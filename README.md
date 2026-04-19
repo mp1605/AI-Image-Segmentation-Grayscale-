@@ -1,6 +1,6 @@
 # ACMSE 2026 Programming Contest – Grayscale Image Segmentation
 
-Meghkumar Patel
+Meghkumar Patel, Troy Univeristy, mpatel224694@troy.edu
 
 This project provides an exact and deterministic algorithm to solve grayscale image segmentation by analyzing the local similarity of pixels. The goal is to split each given image into segments in which the ID of each pixel belongs to the segment in compliance with the rules mentioned below.
 
